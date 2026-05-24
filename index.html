@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="ondebox">
+      <svg class="onde" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+          viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="onda" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352Z" />
+        </defs>
+        <g class="parallaxonde">
+          <use xlink:href="#onda" x="48" y="7"  fill="rgba(51,51,51,1)" />
+          <use xlink:href="#onda" x="48" y="5" fill="rgba(51,51,51,0.5)" />
+          <use xlink:href="#onda" x="48" y="3" fill="rgba(51,51,51,0.3)" />
+          <use xlink:href="#onda" x="48" y="0"  fill="rgba(51,51,51,0.1)" />
+        </g>
+      </svg>
+  </div>
+
+  <div class="nav-mobile">
+    <i class="bi bi-x-lg"></i>
+    <div class="nav-link-mobile">About</div>
+    <div class="nav-link-mobile">Projects</div>
+    <div class="nav-link-mobile">Contact</div>
+  </div>
+
+  <nav>
+    <div class="container nav-content">
+      <div class="logo">Marius</div>
+      <i class="bi bi-list"></i>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+    <div class="container hero-content">
+
+      <div class="hero-text">
+        <h1>
+          Hi, I'm <span>Marius</span><br>
+          Frontend Developer
+        </h1>
+
+        <p>
+          I build responsive, modern, and user-friendly web applications
+          using HTML, CSS, JavaScript, React, and backend technologies.
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn btn-secondary">View Projects</a>
+          <a href="#" class="btn btn-primary">Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about">
+    <div class="container">
+
+      <h2 class="section-title">
+        About
+      </h2>
+
+      <div class="about-grid">
+
+        <div class="card">
+          <h3>Who I Am</h3>
+          <p>
+            Passionate developer focused on building clean UI,
+            interactive experiences, and scalable web apps.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Tech Stack</h3>
+          <p>
+            HTML, CSS, JavaScript, React, Node.js,
+            Express, MongoDB, Git, REST APIs.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Experience</h3>
+          <p>
+            Built personal projects, full-stack apps,
+            automation tools, and responsive websites.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+    <div class="container">
+
+      <h2 class="section-title">
+        Featured <span>Projects</span>
+      </h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-image"></div>
+
+          <div class="project-content">
+            <h3>Restaurant Reservation App</h3>
+
+            <p>
+              Full-stack reservation platform where users can browse restaurants,
+              reserve tables, and explore menus.
+            </p>
+
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image"></div>
+
+          <div class="project-content">
+            <h3>Job Scraper Automation</h3>
+
+            <p>
+              Automated job scraper using Puppeteer and Discord notifications
+              with customizable filters.
+            </p>
+
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Puppeteer</span>
+              <span class="tag">Discord API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image"></div>
+
+          <div class="project-content">
+            <h3>Portfolio Website</h3>
+
+            <p>
+              Responsive portfolio website showcasing projects,
+              skills, and contact information.
+            </p>
+
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+    <div class="container contact">
+
+      <h2 class="section-title">
+        Contact <span>Me</span>
+      </h2>
+
+      <p>
+        Interested in working together or have a project in mind?
+      </p>
+
+      <a href="mailto:your@email.com" class="btn btn-primary">
+        Get In Touch
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+      © 2026 Your Name. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+<script src="./script/main.js"></script>
+</html>
