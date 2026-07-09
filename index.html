@@ -3,188 +3,281 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web Developer Portfolio</title>
+  <title>Marius Malinauskas — Web Developer</title>
+  <meta name="description" content="Portfolio of Marius Malinauskas — Information Systems student and full-stack web developer based in Kaunas, Lithuania." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
     rel="stylesheet"
   >
   <link rel="stylesheet" href="./css/style.css">
-
 </head>
 <body>
 
+  <!-- MOBILE NAV -->
+  <div class="nav-mobile" id="nav-mobile">
+    <button class="icon-btn nav-close" aria-label="Close menu">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <a class="nav-link-mobile" href="#about">About</a>
+    <a class="nav-link-mobile" href="#projects">Projects</a>
+    <a class="nav-link-mobile" href="#contact">Contact</a>
+  </div>
+
   <!-- NAVBAR -->
-  <div class="ondebox">
-      <svg class="onde" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-          viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
-        <defs>
-          <path id="onda" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352Z" />
-        </defs>
-        <g class="parallaxonde">
-          <use xlink:href="#onda" x="48" y="7"  fill="rgba(51,51,51,1)" />
-          <use xlink:href="#onda" x="48" y="5" fill="rgba(51,51,51,0.5)" />
-          <use xlink:href="#onda" x="48" y="3" fill="rgba(51,51,51,0.3)" />
-          <use xlink:href="#onda" x="48" y="0"  fill="rgba(51,51,51,0.1)" />
-        </g>
-      </svg>
-  </div>
-
-  <div class="nav-mobile">
-    <i class="bi bi-x-lg"></i>
-    <div class="nav-link-mobile">About</div>
-    <div class="nav-link-mobile">Projects</div>
-    <div class="nav-link-mobile">Contact</div>
-  </div>
-
   <nav>
     <div class="container nav-content">
-      <div class="logo">
-        <div class="logo-text">Marius Malinauskas</div>
-        <div class="underline"></div>
-        <div class="logo-text-secondary">Porfolio</div>
-      </div>
-      <i class="bi bi-list"></i>
+      <a href="#top" class="logo">
+        <span class="logo-text">Marius Malinauskas</span>
+        <span class="logo-divider"></span>
+        <span class="logo-text-secondary">Developer</span>
+      </a>
+
+      <button class="icon-btn nav-open" aria-label="Open menu">
+        <i class="bi bi-list"></i>
+      </button>
+
       <div class="nav-links">
-        <div class="nav-link">About</div>
-        <div class="nav-link">Projects</div>
-        <div class="nav-link">Contact</div>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
-
-  <section class="hero">
+  <section class="hero" id="top">
     <div class="container hero-content">
 
       <div class="hero-text">
-        <h1>
-          Hi, I'm <span>Marius</span><br>
-          Frontend Developer
+        <h1 class="reveal">
+          Hi, I'm <span>Marius</span>.<br>
+          I build modern web experiences.
         </h1>
 
-        <p>
-          I build responsive, modern, and user-friendly web applications
-          using HTML, CSS, JavaScript, React, and backend technologies.
+        <p class="hero-lede reveal">
+          I'm a 3rd year Software Systems student focused on Machine Learning Engineering, while exploring frontend development as a creative passion. I enjoy bringing these two worlds together by building intelligent solutions with interfaces that people can actually connect with.
         </p>
 
-        <div class="buttons">
-          <a href="#projects" class="btn btn-secondary">View Projects</a>
-          <a href="#" class="btn btn-primary">Download CV</a>
+        <div class="buttons reveal">
+          <a href="#projects" class="btn btn-secondary">View projects</a>
+          <a href="#" class="btn btn-primary" download>Download CV</a>
         </div>
       </div>
 
-      <div class="hero-image">
-      </div>
+      <div class="hero-visual reveal" aria-hidden="true">
+        <svg class="kaunas-illustration" id="kaunas-illustration" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <title>Line illustration of the Kaunas Old Town skyline</title>
 
+          <g class="kv-layer kv-layer--sky">
+            <g class="kv-stars">
+              <circle class="kv-star" cx="70" cy="46" r="1.6" />
+              <circle class="kv-star" cx="140" cy="70" r="1.2" />
+              <circle class="kv-star" cx="200" cy="34" r="1.4" />
+              <circle class="kv-star" cx="266" cy="60" r="1.1" />
+              <circle class="kv-star" cx="330" cy="38" r="1.5" />
+              <circle class="kv-star" cx="368" cy="80" r="1.2" />
+            </g>
+          </g>
+
+          <g class="kv-layer kv-layer--buildings">
+            <!-- old-town rowhouses, gable peaks centered over each facade -->
+            <polyline class="kv-line" points="344,340 344,300 353,285 362,300 362,340" />
+            <polyline class="kv-line" points="364,340 364,295 374,278 384,295 384,340" />
+            <polyline class="kv-line" points="386,340 386,305 395,290 404,305 404,340" />
+
+            <!-- Kaunas Castle -->
+            <rect class="kv-accent kv-line" x="12" y="300" width="116" height="40" />
+            <polyline class="kv-accent kv-line" points="82.4,244 82.4,284 34.4,284 34.4,244" />
+            <polyline class="kv-accent kv-line" points="26.4,242.4 24,240 60.4,196 92.8,240 91.2,242.4 26.4,242.4" />
+            <polyline class="kv-accent kv-line" points="11.2,300 4,300.8 12,284 128,284 136,300.8 128.8,300" />
+            <rect class="kv-accent kv-line" x="55.2" y="256" width="6.4" height="11.2" />
+
+            <!-- Vytautas the Great Church -->
+            <rect class="kv-line" x="182" y="250" width="80" height="90" />
+            <polyline class="kv-line" points="182,250 182,232 194,232 194,216 206,216 206,202 226,202 226,216 238,216 238,232 250,232 250,250" />
+            <circle class="kv-line" cx="222" cy="292" r="11" />
+            <circle class="kv-line" cx="222" cy="292" r="4" />
+            <rect class="kv-line" x="262" y="212" width="24" height="128" />
+            <polyline class="kv-line" points="262,212 274,182 286,212" />
+            <line class="kv-line" x1="274" y1="182" x2="274" y2="168" />
+            <line class="kv-line" x1="269" y1="173" x2="279" y2="173" />
+
+            <!-- Town Hall tower, the "White Swan" -->
+            <rect class="kv-line kv-accent" x="292" y="250" width="48" height="90" />
+            <rect class="kv-line kv-accent" x="304" y="210" width="24" height="40" />
+            <rect class="kv-line kv-accent" x="310" y="182" width="12" height="28" />
+            <polyline class="kv-line kv-accent" points="310,182 316,152 322,182" />
+            <line class="kv-line kv-accent" x1="316" y1="152" x2="316" y2="140" />
+            <circle class="kv-line kv-accent" cx="316" cy="136" r="3" />
+          </g>
+
+          <g class="kv-layer kv-layer--foreground">
+            <!-- ground line raised to meet the building baseline (y=340) flush, no floating gap -->
+            <path class="kv-line" d="M-10,362 Q80,354 140,362 T260,362 T380,362 T430,362" />
+            <path class="kv-line" d="M-10,352 Q80,346 140,352 T260,352 T380,352 T430,352" />
+            <!-- low stone bridge spanning the gap between the castle and the church -->
+            <path class="kv-line" d="M133,339 Q155,308 175,339" />
+            <line class="kv-line" x1="0" y1="341" x2="420" y2="341" />
+            <line class="kv-line" x1="148" y1="339" x2="148" y2="325" />
+            <line class="kv-line" x1="161" y1="339" x2="161" y2="325" />
+          </g>
+        </svg>
+      </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
+  <div class="ondebox">
+    <svg class="onde" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+      <defs>
+        <path id="onda" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352Z" />
+      </defs>
+      <g class="parallaxonde">
+        <use xlink:href="#onda" x="48" y="7" class="wave-layer wave-layer--1" />
+        <use xlink:href="#onda" x="48" y="5" class="wave-layer wave-layer--2" />
+        <use xlink:href="#onda" x="48" y="3" class="wave-layer wave-layer--3" />
+        <use xlink:href="#onda" x="48" y="0" class="wave-layer wave-layer--4" />
+      </g>
+    </svg>
+  </div>
 
+  <!-- ABOUT -->
   <section id="about">
     <div class="container">
 
-      <h2 class="section-title">
-        About
-      </h2>
+      <h2 class="section-title reveal">About</h2>
 
       <div class="about-grid">
 
-        <div class="card">
-          <h3>Who I Am</h3>
+        <div class="card reveal">
+          <div class="card-title">
+            <i class="bi bi-person-lines-fill card-icon"></i>
+            <h3>Who I am</h3>
+          </div>
           <p>
-            Passionate developer focused on building clean UI,
-            interactive experiences, and scalable web apps.
+            I'm a 3rd-year Software Systems student specializing in Machine Learning Engineering at Kauno Kolegija. Alongside my studies, I enjoy exploring frontend development as a creative outlet, building intuitive and engaging user experiences. Outside of programming, I spend my time learning about history and expanding my understanding of the world.
           </p>
         </div>
 
-        <div class="card">
-          <h3>Tech Stack</h3>
-          <p>
-            HTML, CSS, JavaScript, React, Node.js,
-            Express, MongoDB, Git, REST APIs.
-          </p>
+        <div class="card reveal">
+          <div class="card-title">
+            <i class="bi bi-stack card-icon"></i>
+            <h3>Tech stack</h3>
+          </div>
+            <div class="stack-tags">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Vite</span>
+              <span class="tag">UI/UX</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Puppeteer</span>
+              <span class="tag">API Integration</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Mongoose</span>
+              <span class="tag">Database Design</span>
+              <span class="tag">SQL Queries</span>
+              <span class="tag">Python</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Git</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Networking (CCNA)</span>
+            </div>
         </div>
 
-        <div class="card">
-          <h3>Experience</h3>
+        <div class="card reveal">
+          <div class="card-title">
+            <i class="bi bi-diagram-3 card-icon"></i>
+            <h3>How I got here</h3>
+          </div>
           <p>
-            Built personal projects, full-stack apps,
-            automation tools, and responsive websites.
+            My journey in software development began with a fascination for creating
+            things and understanding the technology behind them. Through my Software
+            Systems studies, I have developed a strong foundation in programming,
+            databases, networking, and modern application development.
+            <br><br>
+            While Machine Learning Engineering is my main academic focus, I have
+            also developed a strong interest in frontend development as a way to
+            combine engineering with creativity. I enjoy building applications that
+            are not only technically sound but also intuitive and enjoyable to use.
           </p>
         </div>
 
       </div>
+
+      <div class="now-card reveal">
+        <div class="now-content">
+          <span class="now-label"><i class="bi bi-broadcast"></i> Currently building</span>
+          <h3>Iškalk istoriją</h3>
+          <p>
+            A Lithuanian history exam-prep app — a React frontend paired with
+            an Express and PostgreSQL backend, stocked with real questions
+            pulled from the 2022–2024 state maturity exams.
+          </p>
+        </div>
+
+        <a href="https://github.com/marius-ms/iskalk_istorija" 
+          class="project-btn" 
+          target="_blank" 
+          rel="noopener noreferrer">
+          <i class="bi bi-github"></i> View Code
+        </a>
+      </div>
+</div>
+
     </div>
   </section>
 
   <!-- PROJECTS -->
-
   <section id="projects">
     <div class="container">
 
-      <h2 class="section-title">
-        Featured <span>Projects</span>
-      </h2>
+      <h2 class="section-title reveal">Featured <span>Projects</span></h2>
 
       <div class="projects-grid">
 
-        <div class="project-card">
-          <div class="project-image"></div>
+        <article class="project-card project-card--flagship reveal">
+          <div class="project-image project-image--history">
+          </div>
 
           <div class="project-content">
-            <h3>Restaurant Reservation App</h3>
+            <h3>Išlaikyk istoriją</h3>
+            <span class="project-eyebrow">In progress</span>
 
             <p>
-              Full-stack reservation platform where users can browse restaurants,
-              reserve tables, and explore menus.
+              An exam-prep single-page app for Lithuanian history students,
+              with a year-by-year test mode, instant grading, and a growing
+              question bank sourced straight from the state exams.
             </p>
 
             <div class="tags">
               <span class="tag">React</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">MongoDB</span>
+              <span class="tag">Express</span>
+              <span class="tag">PostgreSQL</span>
             </div>
-            <div class="project-link">
-              <h4>Project code</h4>
-            </div>
+            <a href="https://github.com/marius-ms/iskalk_istorija" target="_blank" rel="noopener noreferrer" class="project-link"><i class="bi bi-github"></i> <span>Project code</span></a>
           </div>
-        </div>
+        </article>
 
-        <div class="project-card">
-          <div class="project-image"></div>
+        <article class="project-card reveal">
+          <div class="project-image project-image--portfolio">
+          </div>
 
           <div class="project-content">
-            <h3>Job Scraper Automation</h3>
+            <h3>Portfolio Site</h3>
+            <span class="project-eyebrow">Completed</span>
 
             <p>
-              Automated job scraper using Puppeteer and Discord notifications
-              with customizable filters.
-            </p>
-
-            <div class="tags">
-              <span class="tag">JavaScript</span>
-              <span class="tag">Puppeteer</span>
-              <span class="tag">Discord API</span>
-            </div>
-            <div class="project-link">
-              <h4>Project code</h4>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image"></div>
-
-          <div class="project-content">
-            <h3>Portfolio Website</h3>
-
-            <p>
-              A minimalistic portfolio website combining the most simple tech stack with AI prompting.
+              The site you are currently on, developed using the most basic web development tools.
             </p>
 
             <div class="tags">
@@ -192,52 +285,78 @@
               <span class="tag">CSS</span>
               <span class="tag">JavaScript</span>
             </div>
-            <div class="project-link">
-              <h4>Project code</h4>
-            </div>
+            <a href="https://github.com/marius-ms/marius-ms.github.io" target="_blank" rel="noopener noreferrer" class="project-link"><i class="bi bi-github"></i> <span>Project code</span></a>
           </div>
-        </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image project-image--scraper">
+          </div>
+
+          <div class="project-content">
+            <h3>Job Scraper Automation</h3>
+            <span class="project-eyebrow">Completed | Obsolete</span>
+            <p>
+              A Puppeteer-based scraper that watches job boards and pushes
+              new, filtered listings straight to Discord.
+            </p>
+
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Puppeteer</span>
+              <span class="tag">Discord API</span>
+            </div>
+            <a href="https://github.com/marius-ms/job_scanner" target="_blank" rel="noopener noreferrer" class="project-link"><i class="bi bi-github"></i> <span>Project code</span></a>
+          </div>
+        </article>
 
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-
   <section id="contact">
     <div class="container contact">
 
-      <h2 class="section-title">
-        Contact <span>Me</span>
-      </h2>
+      <h2 class="section-title reveal">Contact <span>Me</span></h2>
 
-      <p>
-        Interested in working together or have a project in mind?
+      <p class="reveal">
+        Interested in working together, or have a project in mind?
+        I'd like to hear about it.
       </p>
 
-      <a href="mailto:your@email.com" class="btn btn-primary">
-        Get In Touch
+      <a href="mailto:your@email.com" class="btn btn-primary reveal">
+        Get in touch
       </a>
 
-      <p class="dumb-paragraph">
-        Or connect with me on these platforms!
+      <p class="dumb-paragraph reveal">
+        Or find me here
       </p>
 
-      <ul>
-        <li><i class="bi bi-github"></i> <p>github.com/<br>marius-ms</p></li>
-        <li><i class="bi bi-linkedin"></i> <p>linkedin.com/in/<br>mmalinauskas</p></li>
+      <ul class="socials reveal">
+        <li>
+          <a href="https://github.com/marius-ms" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i>
+            <span>github.com/marius-ms</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com/in/mmalinauskas" target="_blank" rel="noopener">
+            <i class="bi bi-linkedin"></i>
+            <span>linkedin.com/in/mmalinauskas</span>
+          </a>
+        </li>
       </ul>
     </div>
   </section>
 
   <!-- FOOTER -->
-
   <footer>
     <div class="container">
-      © 2026 Marius. All rights reserved.
+      © 2026 Marius Malinauskas. Built with HTML, CSS &amp; JavaScript.
     </div>
   </footer>
 
-</body>
 <script src="./script/main.js"></script>
+</body>
 </html>
