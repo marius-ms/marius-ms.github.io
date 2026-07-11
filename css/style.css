@@ -143,6 +143,15 @@ nav {
     width: 100%;
 }
 
+nav .bi {
+    font-size: 2rem;
+    top: -3px;
+}
+
+nav .bi:hover::after{
+    width: 0;
+}
+
 .icon-btn {
     background: none;
     border: none;
@@ -661,7 +670,7 @@ nav {
     margin-bottom: 2rem;
 }
 
-.dumb-paragraph {
+.contact-paragraph {
     margin-top: 3rem;
     margin-bottom: 1rem;
     font-size: 0.9rem;
@@ -762,8 +771,8 @@ footer {
     }
 
     .onde {
-        height: 80px;
-        min-height: 80px;
+        height: 40px;
+        min-height: 40px;
     }
 
     .socials {
@@ -771,10 +780,19 @@ footer {
         align-items: center;
         gap: 1.25rem;
     }
+
+    .now-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* centers button vertically */
+        justify-content: space-between;
+        gap: 2rem;
+    }
 }
 
 @media (min-width: 769px) {
     .nav-open {
         display: none;
     }
+
 }
